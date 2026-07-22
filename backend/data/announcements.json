@@ -1,0 +1,20 @@
+[
+  {
+    "id": "0dabe523-199e-4409-b7f4-887466fb13a6",
+    "title": "Registrations Open for hackATHON 2026",
+    "content": "Excited to announce the annual Hackathon organized by CSE and AI&DS. Top prize worth INR 50,000! Register before July 28, 2026.",
+    "department": "CSE",
+    "date": "2026-07-19T09:19:49.681Z",
+    "createdAt": "2026-07-19T09:19:49.682Z",
+    "updatedAt": "2026-07-19T09:19:49.682Z"
+  },
+  {
+    "id": "f6118da1-6cf9-437b-aafb-60f9bb5c5427",
+    "title": "IoT Expo & Seminar on Edge Computing",
+    "content": "A detailed workshop and seminar covering Edge computing & IoT applications will be conducted on July 25th in Block B Seminar Hall.",
+    "department": "IoT",
+    "date": "2026-07-19T09:19:49.681Z",
+    "createdAt": "2026-07-19T09:19:49.682Z",
+    "updatedAt": "2026-07-19T09:19:49.682Z"
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "id": "210d7b92-1bc8-436e-825f-584ce5fd3bdf",
+    "code": "CSE",
+    "name": "Computer Science and Engineering",
+    "createdAt": "2026-07-19T09:19:49.673Z",
+    "updatedAt": "2026-07-19T09:19:49.673Z"
+  },
+  {
+    "id": "7345f64f-39d4-4f9a-9936-833a35cbc112",
+    "code": "AI&DS",
+    "name": "Artificial Intelligence & Data Science",
+    "createdAt": "2026-07-19T09:19:49.673Z",
+    "updatedAt": "2026-07-19T09:19:49.673Z"
+  },
+  {
+    "id": "890dce2c-b358-4364-9b00-6b65dc77f8fc",
+    "code": "AI&ML",
+    "name": "Artificial Intelligence & Machine Learning",
+    "createdAt": "2026-07-19T09:19:49.673Z",
+    "updatedAt": "2026-07-19T09:19:49.673Z"
+  },
+  {
+    "id": "ace3a32c-320f-495b-80a3-3c5c27f59a03",
+    "code": "ECE",
+    "name": "Electronics and Communication Engineering",
+    "createdAt": "2026-07-19T09:19:49.673Z",
+    "updatedAt": "2026-07-19T09:19:49.673Z"
+  },
+  {
+    "id": "5fedcac5-6677-4dc6-92dd-c48d762e8aac",
+    "code": "IT",
+    "name": "Information Technology",
+    "createdAt": "2026-07-19T09:19:49.673Z",
+    "updatedAt": "2026-07-19T09:19:49.673Z"
+  },
+  {
+    "id": "b38f7c84-a804-45ac-afb3-f1bb873654b3",
+    "code": "EEE",
+    "name": "Electrical and Electronics Engineering",
+    "createdAt": "2026-07-19T09:19:49.673Z",
+    "updatedAt": "2026-07-19T09:19:49.673Z"
+  },
+  {
+    "id": "3047040c-38d6-4875-bf35-93a7ff51734b",
+    "code": "Civil",
+    "name": "Civil Engineering",
+    "createdAt": "2026-07-19T09:19:49.673Z",
+    "updatedAt": "2026-07-19T09:19:49.673Z"
+  },
+  {
+    "id": "7b19b204-1b0c-4f14-8533-9b191c2c47c0",
+    "code": "Mechanical",
+    "name": "Mechanical Engineering",
+    "createdAt": "2026-07-19T09:19:49.673Z",
+    "updatedAt": "2026-07-19T09:19:49.673Z"
+  },
+  {
+    "id": "d1e35ec9-6f3e-4b44-9229-64201eafd9c6",
+    "code": "IoT",
+    "name": "Internet of Things",
+    "createdAt": "2026-07-19T09:19:49.673Z",
+    "updatedAt": "2026-07-19T09:19:49.673Z"
+  }
+]

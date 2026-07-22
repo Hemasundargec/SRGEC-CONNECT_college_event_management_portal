@@ -1,0 +1,119 @@
+[
+  {
+    "id": "01f8a96d-480c-4246-be5d-0b6785a27c9f",
+    "userId": "1cf70ab1-e60d-48db-bd48-fb76927f770a",
+    "title": "Registration Complete",
+    "message": "You registered successfully for ByteCode - Speed Coding Contest. Registration ID: REG-2026-73276",
+    "read": true,
+    "createdAt": "2026-07-19T10:38:42.181Z",
+    "updatedAt": "2026-07-19T10:38:52.068Z"
+  },
+  {
+    "id": "1ddaf44e-9ca9-43b6-b2f5-138d72d10d54",
+    "userId": "4510536f-3c50-4fa1-8e87-bffcf26951a9",
+    "title": "Registration Complete",
+    "message": "You registered successfully for ByteCode - Speed Coding Contest. Registration ID: REG-2026-89468",
+    "read": true,
+    "createdAt": "2026-07-19T11:18:35.429Z",
+    "updatedAt": "2026-07-19T11:20:25.896Z"
+  },
+  {
+    "id": "b4dcfd35-6679-4960-aee5-1c3d7bd60287",
+    "userId": "866293d3-4371-4b94-8794-5cb7de20cdaa",
+    "title": "Registration Complete",
+    "message": "You registered successfully for ByteCode - Speed Coding Contest. Registration ID: REG-2026-92672",
+    "read": true,
+    "createdAt": "2026-07-19T12:04:46.770Z",
+    "updatedAt": "2026-07-22T07:45:23.510Z"
+  },
+  {
+    "id": "e3d50767-3802-455d-b9fe-24993f0a6fd1",
+    "userId": "d8e9a139-66d6-4756-ab01-1d3d0b2eb9cb",
+    "title": "Registration Complete",
+    "message": "You registered successfully for ElectroQuiz 2026. Registration ID: REG-2026-57141",
+    "read": true,
+    "createdAt": "2026-07-22T07:58:46.660Z",
+    "updatedAt": "2026-07-22T07:59:52.943Z"
+  },
+  {
+    "id": "a4f350cb-2880-4c54-bfef-5887b91c5f0c",
+    "userId": "7caad997-1f70-4e3c-b0d1-dedcd807c220",
+    "title": "Registration Complete",
+    "message": "You registered successfully for ByteCode - Speed Coding Contest. Registration ID: REG-2026-31451",
+    "read": true,
+    "createdAt": "2026-07-22T08:03:15.747Z",
+    "updatedAt": "2026-07-22T09:10:09.231Z"
+  },
+  {
+    "id": "68f55980-8f80-40c8-b88d-a7fe4db2f3d0",
+    "userId": "1cf70ab1-e60d-48db-bd48-fb76927f770a",
+    "title": "Registration Approved",
+    "message": "Your registration for ByteCode - Speed Coding Contest (ID: REG-2026-73276) has been approved by the Admin!",
+    "read": false,
+    "createdAt": "2026-07-22T10:42:19.318Z",
+    "updatedAt": "2026-07-22T10:42:19.318Z"
+  },
+  {
+    "id": "671187c5-a75e-43ad-9fc2-1ba3169c531a",
+    "userId": "4510536f-3c50-4fa1-8e87-bffcf26951a9",
+    "title": "Registration Approved",
+    "message": "Your registration for ByteCode - Speed Coding Contest (ID: REG-2026-89468) has been approved by the Admin!",
+    "read": false,
+    "createdAt": "2026-07-22T10:42:22.831Z",
+    "updatedAt": "2026-07-22T10:42:22.831Z"
+  },
+  {
+    "id": "97fc97cf-a53b-45b2-b01c-7af5c0dc0a47",
+    "userId": "d8e9a139-66d6-4756-ab01-1d3d0b2eb9cb",
+    "title": "Registration Approved",
+    "message": "Your registration for ElectroQuiz 2026 (ID: REG-2026-57141) has been approved by the Admin!",
+    "read": false,
+    "createdAt": "2026-07-22T10:42:25.641Z",
+    "updatedAt": "2026-07-22T10:42:25.641Z"
+  },
+  {
+    "id": "772126df-2710-48db-8aac-76cf769c95da",
+    "userId": "866293d3-4371-4b94-8794-5cb7de20cdaa",
+    "title": "Registration Approved",
+    "message": "Your registration for ByteCode - Speed Coding Contest (ID: REG-2026-92672) has been approved by the Admin!",
+    "read": false,
+    "createdAt": "2026-07-22T10:42:27.342Z",
+    "updatedAt": "2026-07-22T10:42:27.342Z"
+  },
+  {
+    "id": "50e169de-7929-43ac-8ab9-6a35ecf110e0",
+    "userId": "7caad997-1f70-4e3c-b0d1-dedcd807c220",
+    "title": "Registration Approved",
+    "message": "Your registration for ByteCode - Speed Coding Contest (ID: REG-2026-31451) has been approved by the Admin!",
+    "read": false,
+    "createdAt": "2026-07-22T10:42:29.316Z",
+    "updatedAt": "2026-07-22T10:42:29.316Z"
+  },
+  {
+    "id": "d9c21bef-5d09-44c9-8c56-0f9a29545f91",
+    "userId": "7caad997-1f70-4e3c-b0d1-dedcd807c220",
+    "title": "Registration Approved",
+    "message": "Your registration for ByteCode - Speed Coding Contest (ID: REG-2026-31451) has been approved by the Admin!",
+    "read": false,
+    "createdAt": "2026-07-22T10:42:29.404Z",
+    "updatedAt": "2026-07-22T10:42:29.404Z"
+  },
+  {
+    "id": "365deb21-18bc-4b31-863f-519694ef9e8f",
+    "userId": "7caad997-1f70-4e3c-b0d1-dedcd807c220",
+    "title": "Registration Approved",
+    "message": "Your registration for ByteCode - Speed Coding Contest (ID: REG-2026-31451) has been approved by the Admin!",
+    "read": false,
+    "createdAt": "2026-07-22T10:42:29.482Z",
+    "updatedAt": "2026-07-22T10:42:29.482Z"
+  },
+  {
+    "id": "2b32ea2e-3f64-420f-ba6f-022bd83b37d9",
+    "userId": "21bb6013-434e-4cd4-af2f-6cb27d64b09e",
+    "title": "Registration Complete",
+    "message": "You registered successfully for PAVAN MEMORIAL TEST . Registration ID: REG-2026-31630",
+    "read": true,
+    "createdAt": "2026-07-22T10:50:42.088Z",
+    "updatedAt": "2026-07-22T10:51:09.650Z"
+  }
+]

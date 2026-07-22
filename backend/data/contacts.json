@@ -1,0 +1,35 @@
+[
+  {
+    "id": "576571ce-0d29-48fa-b479-f6f8e6c33325",
+    "department": "CSE",
+    "facultyCoordinator": "Dr. A. Srinivasan",
+    "studentCoordinator": "Rohan Sharma",
+    "phone": "+91 94440 12345",
+    "email": "cse.coord@campusconnect.edu",
+    "officeLocation": "Block A, 3rd Floor, Room 302",
+    "createdAt": "2026-07-19T09:19:49.676Z",
+    "updatedAt": "2026-07-19T09:19:49.676Z"
+  },
+  {
+    "id": "12296b20-1cee-4c02-a516-a1ba58a56153",
+    "department": "ECE",
+    "facultyCoordinator": "Dr. M. Karpagam",
+    "studentCoordinator": "Anjali Nair",
+    "phone": "+91 94440 54321",
+    "email": "ece.coord@campusconnect.edu",
+    "officeLocation": "Block B, 1st Floor, Room 105",
+    "createdAt": "2026-07-19T09:19:49.676Z",
+    "updatedAt": "2026-07-19T09:19:49.676Z"
+  },
+  {
+    "id": "91695ac4-1098-45ff-9321-6f22fb9cf765",
+    "department": "IT",
+    "facultyCoordinator": "Prof. K. Venkatesh",
+    "studentCoordinator": "Suresh Kumar",
+    "phone": "+91 94440 98765",
+    "email": "it.coord@campusconnect.edu",
+    "officeLocation": "Block A, 4th Floor, Room 404",
+    "createdAt": "2026-07-19T09:19:49.676Z",
+    "updatedAt": "2026-07-19T09:19:49.676Z"
+  }
+]

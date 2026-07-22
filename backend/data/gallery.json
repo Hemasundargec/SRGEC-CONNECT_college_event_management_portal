@@ -1,0 +1,38 @@
+[
+  {
+    "id": "e8288859-6a92-400c-8c4a-db10e0b8fa34",
+    "title": "Project Expo - CSE Hall",
+    "type": "image",
+    "category": "Project Expo",
+    "url": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&q=80&w=1000",
+    "createdAt": "2026-07-19T09:19:49.679Z",
+    "updatedAt": "2026-07-19T09:19:49.679Z"
+  },
+  {
+    "id": "b0a81eff-9433-4a8f-8893-8427406f7de5",
+    "title": "National Hackathon Inauguration",
+    "type": "image",
+    "category": "Hackathon",
+    "url": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&q=80&w=1000",
+    "createdAt": "2026-07-19T09:19:49.679Z",
+    "updatedAt": "2026-07-19T09:19:49.679Z"
+  },
+  {
+    "id": "8d325e7a-7628-4048-a2b1-236f2e7f57ff",
+    "title": "Cultural Festival - Main Stage",
+    "type": "image",
+    "category": "Cultural",
+    "url": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&q=80&w=1000",
+    "createdAt": "2026-07-19T09:19:49.679Z",
+    "updatedAt": "2026-07-19T09:19:49.679Z"
+  },
+  {
+    "id": "5e03b3b8-80cb-4864-b507-98647199f2cc",
+    "title": "fghj",
+    "category": "Hackathon",
+    "type": "image",
+    "url": "/uploads/file-1784462522349-760816458.jpeg",
+    "createdAt": "2026-07-19T12:02:02.371Z",
+    "updatedAt": "2026-07-19T12:02:02.371Z"
+  }
+]
