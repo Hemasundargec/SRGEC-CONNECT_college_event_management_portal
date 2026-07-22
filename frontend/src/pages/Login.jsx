@@ -186,7 +186,7 @@ export default function Login() {
                   <input
                     type="text"
                     required
-                    placeholder="e.g. 22CSE015"
+                    placeholder="e.g. 24481A04G5"
                     value={rollNumber}
                     onChange={(e) => setRollNumber(e.target.value)}
                     className="w-full pl-10 pr-4 py-2.5 bg-slate-900 border border-white/10 rounded-xl text-sm focus:border-indigo-500 focus:outline-none transition-colors uppercase"
@@ -203,7 +203,7 @@ export default function Login() {
               <input
                 type="email"
                 required
-                placeholder="e.g. student@college.edu"
+                placeholder="e.g. Sundar@gmail.com"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 className="w-full pl-10 pr-4 py-2.5 bg-slate-900 border border-white/10 rounded-xl text-sm focus:border-indigo-500 focus:outline-none transition-colors"
