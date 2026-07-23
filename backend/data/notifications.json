@@ -115,5 +115,14 @@
     "read": true,
     "createdAt": "2026-07-22T10:50:42.088Z",
     "updatedAt": "2026-07-22T10:51:09.650Z"
+  },
+  {
+    "id": "6289534a-d902-445a-8bf0-aab94200b692",
+    "userId": "21bb6013-434e-4cd4-af2f-6cb27d64b09e",
+    "title": "Registration Approved",
+    "message": "Your registration for PAVAN MEMORIAL TEST  (ID: REG-2026-31630) has been approved by the Admin!",
+    "read": false,
+    "createdAt": "2026-07-23T12:01:30.356Z",
+    "updatedAt": "2026-07-23T12:01:30.356Z"
   }
 ]

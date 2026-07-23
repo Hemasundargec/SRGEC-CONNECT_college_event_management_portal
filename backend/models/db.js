@@ -10,12 +10,31 @@ if (!fs.existsSync(DATA_DIR)) {
   fs.mkdirSync(DATA_DIR, { recursive: true });
 }
 
+const { MongoClient } = require('mongodb');
+
+let mongoDbInstance = null;
+
+if (process.env.MONGODB_URI) {
+  const client = new MongoClient(process.env.MONGODB_URI);
+  client.connect()
+    .then(() => {
+      mongoDbInstance = client.db('srgec_connect');
+      console.log('⚡ Connected to MongoDB Atlas Cloud Database!');
+      seedDatabase();
+    })
+    .catch(err => console.error('MongoDB Atlas Connection Error:', err));
+}
+
 class Collection {
   constructor(name) {
     this.name = name;
     this.filePath = path.join(DATA_DIR, `${name}.json`);
     this.data = [];
     this.load();
+  }
+
+  get mongoColl() {
+    return mongoDbInstance ? mongoDbInstance.collection(this.name) : null;
   }
 
   load() {
@@ -49,7 +68,6 @@ class Collection {
     }
   }
 
-  // Matches item against a query object
   _matches(item, query) {
     if (!query) return true;
     for (const key in query) {
@@ -61,7 +79,7 @@ class Collection {
   }
 
   find(query = {}) {
-    this.load(); // Ensure we have the latest
+    this.load();
     return this.data.filter(item => this._matches(item, query));
   }
 
@@ -71,20 +89,22 @@ class Collection {
   }
 
   async insertOne(item) {
-    this.load();
     const newItem = {
       id: uuidv4(),
       ...item,
       createdAt: new Date().toISOString(),
       updatedAt: new Date().toISOString()
     };
+    if (this.mongoColl) {
+      await this.mongoColl.insertOne({ ...newItem, _id: newItem.id });
+    }
+    this.load();
     this.data.push(newItem);
     await this.save();
     return newItem;
   }
 
   async insertMany(itemsList) {
-    this.load();
     const createdItems = [];
     for (const item of itemsList) {
       const newItem = {
@@ -93,9 +113,13 @@ class Collection {
         createdAt: new Date().toISOString(),
         updatedAt: new Date().toISOString()
       };
-      this.data.push(newItem);
       createdItems.push(newItem);
     }
+    if (this.mongoColl && createdItems.length > 0) {
+      await this.mongoColl.insertMany(createdItems.map(i => ({ ...i, _id: i.id })));
+    }
+    this.load();
+    this.data.push(...createdItems);
     await this.save();
     return createdItems;
   }
@@ -105,8 +129,10 @@ class Collection {
     const item = this.data.find(item => this._matches(item, query));
     if (!item) return null;
 
-    // Apply updates
     Object.assign(item, updates, { updatedAt: new Date().toISOString() });
+    if (this.mongoColl) {
+      await this.mongoColl.updateOne(query, { $set: updates });
+    }
     await this.save();
     return item;
   }
@@ -120,6 +146,9 @@ class Collection {
         count++;
       }
     });
+    if (this.mongoColl) {
+      await this.mongoColl.updateMany(query, { $set: updates });
+    }
     if (count > 0) {
       await this.save();
     }
@@ -131,6 +160,9 @@ class Collection {
     const index = this.data.findIndex(item => this._matches(item, query));
     if (index === -1) return false;
     this.data.splice(index, 1);
+    if (this.mongoColl) {
+      await this.mongoColl.deleteOne(query);
+    }
     await this.save();
     return true;
   }
@@ -140,6 +172,9 @@ class Collection {
     const initialLength = this.data.length;
     this.data = this.data.filter(item => !this._matches(item, query));
     const deletedCount = initialLength - this.data.length;
+    if (this.mongoColl) {
+      await this.mongoColl.deleteMany(query);
+    }
     if (deletedCount > 0) {
       await this.save();
     }
